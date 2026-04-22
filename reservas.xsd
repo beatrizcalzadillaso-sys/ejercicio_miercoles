@@ -1,0 +1,43 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<xsd:schema xmlns:xsd="http://ww.w3.org/2001/XMLSchema">
+    <xsd:element name= "reserva">
+        <xsd:complexType>
+            <xsd:sequence>
+                <xsd:element name= "acomodationType">
+                   <xsd:simpleType>
+                    <xsd:restriction base="xsd:string">
+                        <xsd:pattern value= "^[A-Z][a-z]*"/>
+                    </xsd:restriction>
+                   </xsd:simpleType> 
+                </xsd:element>
+                <xsd:element name= "checkInDate">
+
+                </xsd:element>
+                <xsd:element name= "checkInTime">
+
+                </xsd:element>
+                <xsd:element name= "checkOutDate">
+
+                </xsd:element>
+                <xsd:element name="checkOutTime">
+
+                </xsd:element>
+                <xsd:element name= "invitado">
+                    <xsd:complexType>
+                        <xsd:sequence>
+                            <xsd:element name= "nombre">
+
+                            </xsd:element>
+                            <xsd:element name= "apellido">
+
+                            </xsd:element>
+                            <xsd:element name="email">
+                                
+                            </xsd:element>
+                        </xsd:sequence>
+                    </xsd:complexType>
+                </xsd:element>
+            </xsd:sequence>
+        </xsd:complexType>
+    </xsd:element>
+</xsd:schema>
